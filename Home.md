@@ -1,6 +1,6 @@
 This plugins allows you to perform dimension warp in the same dimension, warp to arbitrary position in other dimension.
 
-## Template with explanation
+# Template with explanation
 ```
 {
   "MainLevelLayout": 0,
@@ -49,8 +49,8 @@ This plugins allows you to perform dimension warp in the same dimension, warp to
 }
 ```
 
-## Predefined warden events
-### Warp Team [`Type: 160`]
+# Predefined warden events
+## Warp Team [`Type: 160`]
 
 Warp the full teams to the specified locations.
 
@@ -68,7 +68,7 @@ By setting `WarpTeam_WarpAllWarpableBigPickupItems` in the warp location definit
 }
 ```
 
-### Warp Range [`Type: 161`]
+## Warp Range [`Type: 161`]
 Warp players, warpable big pickup items in the specified range.
 
 _'Range'_ is essentially a sphere, defined by its `origin position` and `radius`.
@@ -96,7 +96,7 @@ If a player has his sentry deployed outside of the specified range, you could de
 }
 ```
 
-### Warp Items In Zone [`Type: 162`]
+## Warp Items In Zone [`Type: 162`]
 
 Warp warpable (and possibly also yet-warpable) big pickup items in the specified zone.
 
