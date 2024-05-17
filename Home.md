@@ -33,6 +33,8 @@ This plugins allows you to perform dimension warp in the same dimension, warp to
       "Locations": [
         // list of warp positions,
         // at least 1 position required. In most scenario you should fill in 4 positions.
+       
+        // warp location for player in the first slot
         {
           "Position": {
             "x": -3.5521,
@@ -42,6 +44,21 @@ This plugins allows you to perform dimension warp in the same dimension, warp to
           "LookDir": 0  // look direction, 
                         // acceptable value: 0 (forward), 1 (backward), 2 (left), 3 (right)
                         // default: 0
+        },
+
+        // warp location for player in the second slot
+        {
+            // .........
+        },
+
+        // warp location for player in the third slot
+        {
+            // .........
+        },
+
+        // warp location for player in the fourth slot
+        {
+            // .........
         }
       ]
     }
