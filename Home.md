@@ -1,3 +1,5 @@
+This plugins allows you to perform dimension warp in the same dimension, warp to arbitrary position in other dimension.
+
 ## Template with explanation
 ```
 {
@@ -44,5 +46,70 @@
       ]
     }
   ]
+}
+```
+
+## Predefined warden events
+### Warp Team [`Type: 160`]
+
+Warp the full teams to the specified locations.
+
+Deployed sentries would be picked up automatically.
+
+By setting `WarpTeam_WarpAllWarpableBigPickupItems` in the warp location definition, you could decide if you want to warp warpable big pickup items as well.
+
+```
+{
+  "Type": 160, 
+  "WorldEventObjectFilter": "O5_1_HSU_WARP", // warp to the defined locations
+  "SoundID": 1998147319, // dimension warp sound
+                         // if you dont have any actual dimension, you'll need this SoundID
+  "Delay": 0.0
+}
+```
+
+### Warp Range [`Type: 161`]
+Warp players, warpable big pickup items in the specified range.
+
+_'Range'_ is essentially a sphere, defined by its `origin position` and `radius`.
+
+NOTE: it is possible to have 2 different groups of player separated in 2 different dimensions.
+
+If a player has his sentry deployed outside of the specified range, you could decide if it should automatically pickup the sentry for the player to be warped by setting `WarpRange_WarpDeployedSentryOutsideRange`. 
+
+```
+{ 
+  "Type": 161, 
+
+  // location to warp to
+  "WorldEventObjectFilter": "O5_1_R_Z11",
+  
+   // origin position
+   "Position": {
+    "x": -64.6,
+    "y": -0.4,
+    "z": -30.0
+  },
+
+  // range 
+  "FogTransitionDuration": 2.5 
+}
+```
+
+### Warp Items In Zone [`Type: 162`]
+
+Warp warpable (and possibly also yet-warpable) big pickup items in the specified zone.
+
+This event is mostly used with the previous 2 events to achieve desired big pickup warping behavior.
+
+```
+{ 
+  "Type": 162,
+  "WorldEventObjectFilter": "O5_1_R_Z11",
+  
+  // warp big pickup item in this zone.
+  "DimensionIndex": 0,
+  "Layer": 0,
+  "LocalIndex": 6
 }
 ```
