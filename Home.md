@@ -11,7 +11,7 @@ This plugins allows you to perform dimension warp in the same dimension, warp to
       "WorldEventObjectFilter": "O4_1_GARDEN_END", 
 
       // Dimension to warp to
-      // You can perform warping in a single dimension
+      // You can perform warping in current dimension
       "DimensionIndex": "Reality",
 
       // configuration on warping to this location
